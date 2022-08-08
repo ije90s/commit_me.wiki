@@ -7,7 +7,7 @@
 - 개발도구: Visual Studio Code
 - 사용언어: Javascript, Typescript, Nodejs(nest) 
 - DB: MongoDB
-- 배포: 헤로쿠(백엔드), 네트리파이(프론트엔드)
+- 배포: 헤로쿠(백엔드), [네트리파이(프론트엔드)](https://github.com/ije90s/commit_me_front)
 
 ### 개발 목표
 - 원페이지 화면 구성
