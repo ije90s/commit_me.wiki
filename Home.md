@@ -7,16 +7,13 @@
 - 개발도구: Visual Studio Code
 - 사용언어: Javascript, Typescript, Nodejs(nest) 
 - DB: MongoDB
-- 호스팅서버: 헤로쿠(백엔드), 네트리파이(프론트엔드)
+- 배포: 헤로쿠(백엔드), 네트리파이(프론트엔드)
 
 ### 개발 목표
 - 원페이지 화면 구성
 - 출석체크: 기간 조회시에 출석 확인
 - 랭킹: 누적 활동량 확인, 상세 모달창 팝업
-- 댓글
-- 깃 활동 업데이트용 스케줄링(batch)
-
-### 개발 기술 목표
-- typescript, nest 숙달
 - utterances를 이용한 댓글 구현
-- 깃 API를 이용한 스케줄링 서비스
+- 깃 활동 업데이트용 스케줄링(batch)(with 깃 API)
+
+
