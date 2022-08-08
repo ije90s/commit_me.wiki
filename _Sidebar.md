@@ -8,5 +8,5 @@
 </ul>
 <h1>📝 작업</h1>
 <ul>
-   <li><a href="https://github.com/ije90s/commit_me/wiki/%EA%B8%B0%EB%A1%9D">기록</a></li>
+   <li><a href="https://github.com/ije90s/commit_me/wiki/%EA%B8%B0%EB%A1%9D#%EB%B0%B1%EC%97%94%EB%93%9C">백엔드</a></li>
 </ul>
