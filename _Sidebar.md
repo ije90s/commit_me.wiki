@@ -6,7 +6,7 @@
    <li><a href="https://github.com/ije90s/commit_me/wiki/%EA%B8%B0%EB%8A%A5">기능</a></li>
    <li><a href="https://github.com/ije90s/commit_me/wiki/%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1">화면 구성</a></li>
 </ul>
-<h1>📝 작업</h1>
+<h1>📝 Record</h1>
 <ul>
    <li><a href="https://github.com/ije90s/commit_me/wiki/%EA%B8%B0%EB%A1%9D#%EB%B0%B1%EC%97%94%EB%93%9C">백엔드</a></li>
 </ul>
