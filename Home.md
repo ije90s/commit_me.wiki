@@ -3,7 +3,7 @@
 
 모각코(모여서 각자 코딩)를 진행하면서 수동으로 출석체크하는 불편함때문에 활동을 한눈에 볼 수 있는 커밋미 사이트를 만들게 되었다. 
 
-프론트엔드 레포 👉 _https://github.com/ije90s/commit_me_front_
+_👉 프론트엔드 https://github.com/ije90s/commit_me_front_
 
 ### 개발 환경
 - 개발도구: Visual Studio Code
