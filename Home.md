@@ -9,7 +9,7 @@ _👉 프론트엔드 https://github.com/ije90s/commit_me_front_
 - 개발도구: Visual Studio Code
 - 사용언어: Javascript, Typescript, Nodejs(nest) 
 - DB: MongoDB
-- 배포: 헤로쿠(백엔드), 네트리파이(프론트엔드)
+- 배포: Heroku(백엔드), Netlify(프론트엔드)
 
 ### 개발 목표
 - 원페이지 화면 구성
@@ -18,4 +18,7 @@ _👉 프론트엔드 https://github.com/ije90s/commit_me_front_
 - utterances를 이용한 댓글 구현
 - 깃 활동 업데이트용 스케줄링(batch)(with 깃 API)
 
+### Collabolator
+- [ije90s](https://github.com/ije90s) | 백엔드, 프론트(출석체크 조회), 배포
+- [jiyeon0320](https://github.com/jiyeon0320) | 프론트(출석체크 제외 나머지)
 
